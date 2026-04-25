@@ -1,0 +1,14 @@
+[
+  {
+    "name": "mempalace",
+    "command": "python3",
+    "args": ["-m", "mempalace.mcp_server"],
+    "env": {
+      "PATH": "/ABS/PATH/TO/golem-mempalace-mcp/.venv/bin:/usr/bin:/bin",
+      "PYTHONPATH": "/ABS/PATH/TO/golem-mempalace-mcp"
+    },
+    "enabled": true,
+    "description": "MemPalace MCP server"
+  }
+]
+
